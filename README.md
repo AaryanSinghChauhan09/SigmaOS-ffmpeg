@@ -1,16 +1,29 @@
 # SigmaOS-ffmpeg
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS FFmpeg media processing integration component.
 
-- **Category:** Multimedia
-- **Engine:** media_player
-- **Language:** Rust
+## Features
+
+- FFmpeg configuration management
+- Codec preset management
+- Media processing wrapper
 
 ## Build & Test
 
 ```sh
 cargo build
 cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
-Part of the SigmaOS multi-repository component ecosystem.
+## License
+
+GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **Media** repositories:
+
+- [SigmaOS-vlc](../SigmaOS-vlc/README.md) — VLC integration
+- [SigmaOS-obs-studio](../SigmaOS-obs-studio/README.md) — OBS Studio integration
