@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ffmpeg-maintenance
-description: Maintain SigmaOS-ffmpeg (component): FFmpeg media processing integration for SigmaOS
+description: "Maintain SigmaOS-ffmpeg (component): FFmpeg media processing integration for SigmaOS"
 ---
 
 # SigmaOS-ffmpeg Maintenance & Parity Skill
