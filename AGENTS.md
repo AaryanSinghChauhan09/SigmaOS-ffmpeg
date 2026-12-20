@@ -1,4 +1,4 @@
-# AGENTS.md — Component
+# AGENTS.md — SigmaOS-ffmpeg
 
 Machine-readable rules for AI agents working in this repository.
 
