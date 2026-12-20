@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Media** repositories:
 
-- [SigmaOS-vlc](../SigmaOS-vlc/README.md) — VLC integration
-- [SigmaOS-obs-studio](../SigmaOS-obs-studio/README.md) — OBS Studio integration
+- [SigmaOS-vlc](https://github.com/AaryanSinghChauhan09/SigmaOS-vlc) — VLC integration
+- [SigmaOS-obs-studio](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio) — OBS Studio integration
