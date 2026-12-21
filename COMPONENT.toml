@@ -3,3 +3,6 @@ name = "SigmaOS-ffmpeg"
 kind = "component"
 version = "0.1.0"
 description = "FFmpeg media processing integration for SigmaOS"
+
+[maturity]
+status = "implemented"
