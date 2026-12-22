@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "FFmpeg media processing integration for SigmaOS"
 
+[contract]
+provides = ["sigmaos-ffmpeg"]
+depends_on = []
+
 [maturity]
 status = "implemented"
