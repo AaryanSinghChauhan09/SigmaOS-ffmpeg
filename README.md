@@ -1,29 +1,38 @@
 # SigmaOS-ffmpeg
 
-SigmaOS FFmpeg media processing integration component.
+> FFmpeg media processing integration for SigmaOS
 
-## Features
+Wraps FFmpeg for SigmaOS: codec/preset management, media probing, and
+conversion pipelines driven by SigmaOS conventions.
 
-- FFmpeg configuration management
-- Codec preset management
-- Media processing wrapper
+## Details
+
+- **Kind:** binary + library (`sigmaos_ffmpeg`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-ffmpeg probe <input>
+sigmaos-ffmpeg convert <input> <output> [--preset NAME] [--preset-dir DIR]
+sigmaos-ffmpeg --codec <name> / --version
+```
+
+`presets/` holds named conversion profiles; `--preset-dir` overrides the
+lookup path.
 
 ## See Also
 
-Related SigmaOS **Media** repositories:
-
-- [SigmaOS-video](https://github.com/AaryanSinghChauhan09/SigmaOS-video) — VLC integration
-- [SigmaOS-obs-studio](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio) — OBS Studio integration
+- [SigmaOS-gstreamer](https://github.com/AaryanSinghChauhan09/SigmaOS-gstreamer)
+- [SigmaOS-codecs](https://github.com/AaryanSinghChauhan09/SigmaOS-codecs)
