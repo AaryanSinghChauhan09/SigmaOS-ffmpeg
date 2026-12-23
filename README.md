@@ -34,5 +34,5 @@ lookup path.
 
 ## See Also
 
-- [SigmaOS-gstreamer](https://github.com/AaryanSinghChauhan09/SigmaOS-gstreamer)
-- [SigmaOS-codecs](https://github.com/AaryanSinghChauhan09/SigmaOS-codecs)
+- [SigmaOS-pipewire-studio](https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire-studio)
+- [SigmaOS-media-codecs](https://github.com/AaryanSinghChauhan09/SigmaOS-media-codecs)
